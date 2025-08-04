@@ -1,0 +1,15 @@
+Cybersecurity Internship -Task 1
+
+Tool: Nmap (via Termux)  
+Device: Android  
+Target: scanme.nmap.org  
+
+Commands Used:
+pkg update  
+pkg install nmap  
+nmap scanme.nmap.org  
+
+Open Ports Found:
+- 22/tcp – SSH  
+- 80/tcp – HTTP  
+Task Completed Successfully
